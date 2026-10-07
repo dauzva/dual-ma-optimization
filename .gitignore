@@ -1,0 +1,11 @@
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# large market data (10+ GB) and generated results
+data/**/*.dat
+data/*.xlsx
+outputs/

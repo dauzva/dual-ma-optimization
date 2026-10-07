@@ -1,0 +1,7 @@
+# Tested with Python 3.12.2, Windows x64.
+numpy==2.5.3
+pandas==3.0.6
+deap==1.4.4
+matplotlib==3.11.2
+openpyxl==3.1.5
+pytest==9.1.1
