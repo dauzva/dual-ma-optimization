@@ -53,7 +53,7 @@ FX_DATA_ROOT = ""  # empty => infer from each dat path (expects data/1min under 
 USE_LOOKINSIDEBAR = True
 LOOKINSIDEBAR_MINUTE_DATA_DIR = "data/1min"
 
-SLIPPAGE_XLSX = "data/slippage.xlsx"
+SLIPPAGE_XLSX = ""  # no slippage.xlsx available => zero-cost execution; set to "data/slippage.xlsx" when provided
 OUTPUT_ROOT = "outputs/optimization_runs"
 RUN_NAME = ""  # empty => auto-generated
 CONTINUE_LAST = True
