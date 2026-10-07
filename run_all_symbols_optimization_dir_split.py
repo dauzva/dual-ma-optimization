@@ -81,7 +81,7 @@ ARCHIVE_PKL_FILENAMES: tuple[str, ...] = (
 # Remove heavy per-dir artifacts once final merged outputs are built.
 # Keeps only small per-dir summaries/configs for traceability.
 CLEAN_SUBRUN_HEAVY_ARTIFACTS_AFTER_SUCCESS = True
-EXPECTED_SYMBOLS_PER_DIR = 53
+EXPECTED_SYMBOLS_PER_DIR = 55
 RUN_CONFIG_FILE = "dir_split_run_config.json"
 # =======================================================
 
@@ -271,7 +271,7 @@ def _create_final_overview_notebook(run_dir: Path, expected_symbols_per_dir: int
         "metadata": {},
         "outputs": [],
         "source": [
-            "# DIR-SPLIT completeness check (expected 53*3)\n",
+            "# DIR-SPLIT completeness check (expected symbols per dir * 3)\n",
             "summary_path = RUN_DIR / 'all_symbols_run_summary.csv'\n",
             f"EXPECTED_SYMBOLS_PER_DIR = {int(expected_symbols_per_dir)}\n",
             f"EXPECTED_DIR_VALUES = {list(int(x) for x in dir_values)}\n",

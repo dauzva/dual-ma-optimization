@@ -83,7 +83,7 @@ their corresponding FX files. Missing required files fail before optimization.
 - Training ends before 2020-01-01; minimum in-sample entries: 20.
 - A SID is kept only when in-sample PnL is positive and the number of ENTRY or
   ENTRY_REV fills strictly before the training cutoff meets that minimum.
-- Expected symbols per direction: 53. Change `EXPECTED_SYMBOLS_PER_DIR` when
+- Expected symbols per direction: 55 (the 55 bundled symbols). Change `EXPECTED_SYMBOLS_PER_DIR` when
   sharing a smaller universe. Preflight reports the actual count if it differs.
 - Symbol workers: 13; post-review workers: 15. Reduce these for smaller machines;
   each symbol worker may load a large minute history.
