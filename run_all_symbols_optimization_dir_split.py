@@ -48,7 +48,7 @@ SYMBOL_JOBS = 13
 PROGRESS_TOP_PCT = 10.0
 FITNESS_METRIC = "return_on_account"  # "return_on_account" | "sharpe"
 MARGIN_PER_CONTRACT = 0.0
-CONVERT_NONUSD_TO_USD = True
+CONVERT_NONUSD_TO_USD = False  # EURUSD/GBPUSD 1min files not available; set True once added under data/1min
 FX_DATA_ROOT = ""  # empty => infer from each dat path (expects data/1min under root)
 USE_LOOKINSIDEBAR = True
 LOOKINSIDEBAR_MINUTE_DATA_DIR = "data/1min"
